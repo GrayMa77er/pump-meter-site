@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exclusive Pumping Schedule Maker (Free, Printable)</title>
+<meta name="description" content="Make an evenly spaced exclusive pumping schedule for 6 to 12 sessions a day, with an optional longer stretch at night, and print it. Free, no sign-up.">
+<link rel="canonical" href="https://pumpmeter.app/guides/exclusive-pumping-schedule/">
+<meta name="apple-itunes-app" content="app-id=6835557262">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pump Meter">
+<meta property="og:title" content="Exclusive Pumping Schedule Maker (Free, Printable)">
+<meta property="og:description" content="Make an evenly spaced exclusive pumping schedule for 6 to 12 sessions a day, with an optional longer stretch at night, and print it. Free, no sign-up.">
+<meta property="og:url" content="https://pumpmeter.app/guides/exclusive-pumping-schedule/">
+<meta property="og:image" content="https://pumpmeter.app/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon-32.png">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+</head>
+<body>
+<header><div class="inner"><a class="brand" href="../../"><img src="../../images/logo-96.png" alt="" width="32" height="32">Pump Meter</a><nav><a href="../../guides/" aria-current="page">Guides</a><a href="../../support/">Support</a><a href="../../privacy/">Privacy</a><a href="../../terms/">Terms</a></nav></div></header>
+<main>
+<h1>Exclusive pumping schedule maker</h1>
+<p>In the first three to four months, La Leche League suggests pumping 8 to 12 times in 24 hours, with gaps of no more than 2 to 3 hours and one longer stretch of 4 to 5 hours at night if your supply holds up. Pick your sessions and start time below for an evenly spaced schedule.</p>
+<form class="tool no-print" id="schedule">
+<div class="row"><label for="sessions">Sessions in 24 hours</label><div class="field"><select id="sessions" name="sessions"><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></div><p class="hint">8 to 12 in the first three to four months.</p></div>
+<div class="row"><label for="start">First session of the day</label><div class="field"><input id="start" name="start" type="time" value="06:00"></div></div>
+<div class="row"><label for="night">Longest stretch at night</label><div class="field"><select id="night" name="night"><option value="0">Keep every gap the same</option><option value="4">4 hours</option><option value="5">5 hours</option></select></div><p class="hint">La Leche League suggests keeping at least one session overnight, ideally between 2 and 5 am. Move your first session to shift the stretch.</p></div>
+</form>
+<h2 class="schedule-title">Your pumping schedule</h2>
+<p id="schedule-summary" aria-live="polite">8 sessions, every 3 h around the clock.</p>
+<ol class="schedule" id="schedule-list"><li>6:00 AM</li><li>9:00 AM</li><li>12:00 PM</li><li>3:00 PM</li><li>6:00 PM</li><li>9:00 PM</li><li>12:00 AM</li><li>3:00 AM</li></ol>
+<p class="no-print"><button type="button" onclick="window.print()">Print this schedule</button></p>
+<script src="../../js/pumping-schedule.js" defer></script>
+<div class="no-print">
+<h2>How often to pump when you exclusively pump</h2>
+<ul><li><strong>The first three to four months.</strong> This is when your supply is being built, so La Leche League suggests 8 to 12 sessions in 24 hours (<a href="https://laleche.org.uk/?p=87261">Exclusively expressing breastmilk for your baby</a>).</li><li><strong>At night.</strong> Keep at least one session overnight, ideally between 2 and 5 am, when prolactin, the hormone that makes milk, is highest. One longer stretch of 4 to 5 hours is fine if your supply doesn't drop.</li><li><strong>Exact times don't matter much.</strong> A schedule is a guide. Shifting a session by half an hour to fit your day is fine; what matters is the number of sessions and avoiding long gaps.</li></ul>
+<h2>Dropping sessions later</h2>
+<p>Once your supply is established, usually around three to four months, you can reduce sessions slowly if you want to:</p>
+<ul><li>Start by lengthening the gaps between night sessions, while keeping one session at night.</li><li>After three or four weeks, consider dropping one daytime session, then re-space the others so there are no long gaps. Long gaps can lead to blocked ducts or mastitis.</li><li>Watch your daily total for a few days after each change before making another.</li></ul>
+<h2>Sticking to your schedule</h2>
+<ul><li><strong>Set reminders.</strong> <a href="../../">Pump Meter</a>, a free iPhone app, can remind you when it's been a while since your last session, and stays quiet during your quiet hours.</li><li><strong>Log every session.</strong> Pump Meter shows every session by time of day, so you can see which ones are most productive before you choose one to drop.</li><li><strong>Prefer paper?</strong> Pair this schedule with a <a href="../printable-pumping-log/">free printable pumping log</a>.</li></ul>
+<p><em>This tool is general information, not medical advice. If you're worried about your supply, talk to your doctor, midwife or an IBCLC lactation consultant.</em></p>
+</div>
+<p class="app-store end"><a href="https://apps.apple.com/app/id6835557262"><picture>
+<source srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us" media="(prefers-color-scheme: dark)">
+<img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="120" height="40">
+</picture></a></p>
+</main>
+<footer><div class="inner">Contact: <a href="mailto:support@pumpmeter.app">support@pumpmeter.app</a></div></footer>
+</body>
+</html>
